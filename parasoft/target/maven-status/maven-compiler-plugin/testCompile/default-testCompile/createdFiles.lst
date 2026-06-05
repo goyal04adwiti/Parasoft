@@ -1,0 +1,5 @@
+baseparasoft\TestBase.class
+testsparasoft\TestLogin.class
+pagesparasoft\loginpage.class
+utilsparasoft\ConfigReader.class
+pagesparasoft\homepage.class

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Parabank Suite">
+
+    <test name="Login Test">
+
+        <classes>
+
+            <class name="testsparasoft.TestLogin"/>
+
+        </classes>
+
+    </test>
+
+</suite>
